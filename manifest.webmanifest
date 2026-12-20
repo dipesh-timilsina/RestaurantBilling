@@ -1,1 +1,18 @@
-{"name":"MyEasyBill — Billing made easy","short_name":"MyEasyBill","start_url":"./","scope":"./","display":"standalone","background_color":"#f5f7f3","theme_color":"#173c30","description":"Friendly billing, tables and stock management for cafés and restaurants."}
+{
+  "name": "MyEasyBill — Billing made easy",
+  "short_name": "MyEasyBill",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#24483b",
+  "description": "Friendly billing, tables and stock management for cafés and restaurants.",
+  "icons": [
+    {
+      "src": "assets/myeasybill-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
