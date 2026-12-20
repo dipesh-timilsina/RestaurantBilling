@@ -27,3 +27,11 @@ Import this repository into Vercel as a static site. Framework preset: **Other**
 
 ## Local run
 Serve the folder over localhost (VS Code Live Server or `python -m http.server 5500`). Service workers require localhost or HTTPS.
+
+
+## Google Sheets permanent-data backup
+- In Settings, connect a Google Sheet URL, its bound Apps Script Web App URL, and the shared access key.
+- Follow [Google Sheets setup](GOOGLE_SHEETS_SETUP.md) to create the script and configure the key.
+- Sync is manual and uploads only business profile, menu, stock, availability, and table setup. It excludes active bills, completed transactions, daily totals, reports, and local Google connection settings.
+- Restore replaces permanent business data but preserves the current device's active bills and transaction history.
+- The browser sends writes through a no-CORS request and verifies them with a JSONP read. Use only your own sheet and keep the access key private.
