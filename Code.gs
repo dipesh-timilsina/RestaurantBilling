@@ -10,6 +10,8 @@ function doGet(e) {
   let result;
   try {
     authorize_(p.key);
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    if (!ss || p.sheetId !== ss.getId()) throw new Error("This Apps Script is not bound to the Google Sheet link entered in MyEasyBill.");
     const sheet = getSheet_();
     if (p.action === "ping") {
       result = { ok: true, sheetName: SpreadsheetApp.getActiveSpreadsheet().getName(), spreadsheetUrl: SpreadsheetApp.getActiveSpreadsheet().getUrl() };
