@@ -15,3 +15,19 @@
 
 
 
+
+/* Compact receipt cards in the daily transaction history */
+.transaction-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.report-bill{min-width:0;padding:15px;border:1px solid #dcd2c2;border-radius:12px;background:linear-gradient(160deg,#fffefa,#fbf8f1);box-shadow:0 3px 10px #352b1d0a;break-inside:avoid}
+.report-bill-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding-bottom:11px;border-bottom:1px dashed #d9cfbf}
+.report-bill-head>div{min-width:0}.report-bill-head .eyebrow{display:block;font-size:8px;letter-spacing:1.2px;margin-bottom:5px}
+.report-bill-head b{display:block;color:var(--forest-deep);font-size:13px}.report-bill-head small{display:block;color:var(--muted);font-size:10px;margin-top:4px;overflow-wrap:anywhere}
+.report-bill-head>strong{font:700 15px "Playfair Display",serif;color:var(--forest-deep);text-align:right;overflow-wrap:anywhere}
+.report-bill-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;color:var(--muted);font-size:10px}
+.report-payment{padding:4px 8px;border-radius:20px;background:#e9efe8;color:#426b4d;font-weight:700}
+.report-bill-lines{padding:3px 0 10px}.report-bill-lines>div{display:flex;justify-content:space-between;gap:9px;padding:5px 0;font-size:10px;color:#62594e;border-bottom:1px dotted #e9e1d5}
+.report-bill-lines>div:last-child{border-bottom:0}.report-bill-lines>div span{min-width:0;overflow-wrap:anywhere}.report-bill-lines>div b{white-space:nowrap;font-weight:700}
+.report-bill-footer{display:flex;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px dashed #d9cfbf;color:var(--muted);font-size:9px}
+.report-bill-footer b{display:block;color:var(--forest-deep);font-size:11px;margin-top:3px}
+@media(max-width:1050px){.transaction-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.transaction-grid{grid-template-columns:1fr;gap:10px}.report-bill{padding:13px}}
