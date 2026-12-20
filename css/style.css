@@ -15,3 +15,5 @@
 
 /* Retail billing must not expose the table selector; display:grid otherwise overrides the browser hidden rule. */
 .table-picker[hidden]{display:none!important}
+
+#table-count-field[hidden]{display:none!important}
