@@ -12,3 +12,6 @@
 .google-panel label{margin:15px 0}.google-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.google-panel>a{color:var(--forest);font-size:12px;font-weight:700}.google-panel .tiny{margin:12px 0}@media(max-width:760px){.google-actions>*{flex:1 1 100%}}
 
 .report-bill{padding:12px 0 16px;border-bottom:1px solid var(--line);break-inside:avoid}.report-bill:last-child{border-bottom:0}.report-bill-lines{padding:2px 12px 9px}.report-bill-lines>div{display:flex;justify-content:space-between;gap:12px;padding:4px 0;font-size:11px;color:#62594e}.report-bill>small{display:block;padding:0 12px;color:var(--muted);font-size:10px}.report-stats{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:760px){.report-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.report-bill-lines{padding-inline:4px}}
+
+/* Retail billing must not expose the table selector; display:grid otherwise overrides the browser hidden rule. */
+.table-picker[hidden]{display:none!important}
