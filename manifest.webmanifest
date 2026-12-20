@@ -6,7 +6,7 @@
   "display": "standalone",
   "background_color": "#f7f3eb",
   "theme_color": "#24483b",
-  "description": "Friendly billing, tables and stock management for cafés and restaurants.",
+  "description": "Friendly billing, tables and menu management for cafés and restaurants.",
   "icons": [
     {
       "src": "assets/myeasybill-logo.svg",
